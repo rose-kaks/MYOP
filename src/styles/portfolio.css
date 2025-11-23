@@ -1,0 +1,126 @@
+.portfolio {
+  min-height: 100vh;
+  background: #0f0f1e;
+  color: #e0e0ff;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.7;
+  padding-bottom: 5rem;
+  transition: background 1s ease;
+}
+
+.portfolio header {
+  text-align: center;
+  padding: 8rem 2rem 4rem;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+.portfolio h1 {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.portfolio .title {
+  font-size: 2rem;
+  opacity: 0.9;
+  margin: 1rem 0;
+}
+
+.portfolio .bio {
+  font-size: 1.4rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  opacity: 0.85;
+}
+
+.skills, .projects {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skills h2, .projects h2 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: #bb88ff;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.skill-tags span {
+  background: rgba(187, 136, 255, 0.2);
+  padding: 0.8rem 1.8rem;
+  border-radius: 50px;
+  border: 1px solid #bb88ff;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.skill-tags span:hover {
+  background: #bb88ff;
+  color: #000;
+  transform: translateY(-5px);
+}
+
+.project-card {
+  background: rgba(255,255,255,0.05);
+  padding: 2rem;
+  border-radius: 20px;
+  margin: 2rem auto;
+  max-width: 800px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.4s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  border-color: #bb88ff;
+}
+
+.project-card h3 {
+  color: #bb88ff;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: rgba(0,0,0,0.6);
+  margin-top: 5rem;
+}
+
+.links {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.links a {
+  color: #bb88ff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #bb88ff;
+  border-radius: 50px;
+  transition: all 0.3s;
+}
+
+.links a:hover {
+  background: #bb88ff;
+  color: #000;
+  transform: scale(1.1);
+}

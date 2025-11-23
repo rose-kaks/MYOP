@@ -1,0 +1,33 @@
+.intro-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.glitch {
+  font-size: 7rem;
+  font-weight: 900;
+  animation: glitch 3s infinite;
+}
+
+@keyframes glitch {
+  0%,100% { text-shadow: 0.05em 0 0 #00fffc, -0.05em 0 0 #fc00ff; }
+  14% { text-shadow: 0.05em 0 0 #00fffc, -0.05em 0 0 #fc00ff; }
+  15% { text-shadow: -0.05em -0.05em 0 #00fffc, 0.05em 0.05em 0 #fc00ff; }
+  50% { text-shadow: 0.05em 0.05em 0 #00fffc, -0.05em -0.05em 0 #fc00ff; }
+}
+
+.press-any {
+  margin-top: 3rem;
+  font-size: 1.5rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
