@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 
 function Generating({ spokenText, onComplete }) {
-  const API_KEY = "AIzaSyA9bHhXupzeWYwocSOKlQOzalhNvUYJtSY";
+  const API_KEY = "";
   const MODEL_NAME = "gemini-2.5-flash-preview-09-2025";
   const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${API_KEY}`;
 
